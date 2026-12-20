@@ -1,0 +1,52 @@
+{
+  "reviewers": [
+    { "email": "reviewer1@example.com", "name": "Rina Wulandari" },
+    { "email": "reviewer2@example.com", "name": "Andi Pratama" },
+    { "email": "reviewer3@example.com", "name": "Dewi Lestari" },
+    { "email": "reviewer4@example.com", "name": "Fajar Nugroho" },
+    { "email": "reviewer5@example.com", "name": "Putri Maharani" },
+    { "email": "reviewer6@example.com", "name": "Rizky Ramadhan" },
+    { "email": "reviewer7@example.com", "name": "Nadia Safitri" },
+    { "email": "reviewer8@example.com", "name": "Bayu Setiawan" },
+    { "email": "reviewer9@example.com", "name": "Intan Permata" },
+    { "email": "reviewer10@example.com", "name": "Dimas Saputra" }
+  ],
+  "comments": {
+    "elektronik": [
+      { "rating": 5, "text": "Barangnya sesuai deskripsi, {product} berfungsi normal dan dikemas dengan rapi. Pengiriman juga cepat." },
+      { "rating": 5, "text": "Sudah dipakai beberapa hari dan sejauh ini puas banget. Kualitas {product} di atas ekspektasi untuk harganya." },
+      { "rating": 4, "text": "Produk original dan berfungsi baik. Cuma kotaknya sedikit penyok saat diterima, tapi isinya aman." },
+      { "rating": 5, "text": "Mantap, {product} persis seperti di foto. Penjual responsif dan pengiriman nggak lama." },
+      { "rating": 4, "text": "Kualitas bagus, sesuai harga. Ada sedikit perbedaan warna dari foto tapi tetap oke." },
+      { "rating": 5, "text": "Packing bubble wrap tebal, aman sampai rumah. {Product} langsung saya pakai dan berfungsi sempurna." },
+      { "rating": 4, "text": "Sejauh ini bekerja dengan baik. Buku panduan di dalamnya cukup jelas untuk pemakaian pertama." },
+      { "rating": 5, "text": "Rekomendasi buat yang cari {product} dengan harga bersahabat. Sudah saya pakai tiap hari." },
+      { "rating": 3, "text": "Fungsinya sesuai, tapi kabelnya agak pendek dari yang saya kira. Secara keseluruhan masih layak." },
+      { "rating": 5, "text": "Pengiriman kilat, barang sesuai, dan setelah dicek semua fungsi normal. Puas belanja di toko ini." }
+    ],
+    "fashion": [
+      { "rating": 5, "text": "Bahan {product} adem dan nyaman dipakai. Ukurannya sesuai dengan tabel size, jahitan rapi." },
+      { "rating": 5, "text": "Warnanya sama seperti di foto, tidak mengecewakan. Sudah dicuci tetap tidak luntur." },
+      { "rating": 4, "text": "Bahannya lumayan tebal dan enak dipakai. Ukuran sedikit lebih besar, jadi pertimbangkan turun satu size." },
+      { "rating": 5, "text": "Puas banget, {product} terlihat rapi dan tidak murahan. Packing aman dan pengiriman cepat." },
+      { "rating": 4, "text": "Sesuai deskripsi, nyaman untuk pemakaian harian. Jahitan bagian dalam masih ada benang sisa, tapi tidak mengganggu." },
+      { "rating": 5, "text": "Beli untuk dipakai kerja, {product} tampil elegan dan nyaman seharian. Recommended!" },
+      { "rating": 4, "text": "Kualitas oke sesuai harga. Pengiriman agak telat satu hari dari estimasi, tapi barangnya bagus." },
+      { "rating": 5, "text": "Sudah repeat order, kualitas {product} konsisten. Bahan tidak bikin gerah dan jahitannya kuat." },
+      { "rating": 3, "text": "Modelnya bagus, sayangnya warnanya sedikit lebih gelap dari foto. Tetap saya pakai karena bahannya nyaman." },
+      { "rating": 5, "text": "Penjual fast respon, barang sesuai pesanan, dan kualitas {product} memuaskan. Terima kasih!" }
+    ],
+    "rumah-tangga": [
+      { "rating": 5, "text": "{Product} kokoh, mudah dirakit, dan sesuai dengan gambar. Pengiriman cepat serta packing rapi." },
+      { "rating": 5, "text": "Fungsional banget, {product} membantu merapikan rumah. Bahannya tebal dan tidak mudah rusak." },
+      { "rating": 4, "text": "Barang sesuai deskripsi dan berfungsi baik. Ada sedikit baret halus, mungkin dari pengiriman, tapi tetap layak." },
+      { "rating": 5, "text": "Harga bersahabat dengan kualitas {product} sebagus ini. Sudah dipakai beberapa hari dan puas." },
+      { "rating": 4, "text": "Ukurannya sesuai yang tertera di deskripsi. Warna sesuai, cuma kemasannya agak sederhana." },
+      { "rating": 5, "text": "Pengiriman aman dengan bubble wrap. {Product} langsung terpasang dan membuat ruangan lebih rapi." },
+      { "rating": 4, "text": "Cukup kokoh dan mudah dibersihkan. Perlu sedikit tenaga saat perakitan pertama, tapi hasilnya memuaskan." },
+      { "rating": 5, "text": "Suka banget! {product} terlihat bagus di rumah dan kualitasnya tidak mengecewakan." },
+      { "rating": 3, "text": "Secara fungsi oke, tapi ukurannya lebih kecil dari perkiraan saya. Baca deskripsi dengan teliti sebelum beli." },
+      { "rating": 5, "text": "Sudah beli beberapa kali di toko ini, {product} selalu sesuai deskripsi. Penjual amanah." }
+    ]
+  }
+}

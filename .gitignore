@@ -1,0 +1,43 @@
+# Dependensi
+node_modules/
+
+# Build & cache
+dist/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+.swc/
+.eslintcache
+
+# Environment lokal (mengandung kredensial dev)
+.env
+.env.local
+.env.*.local
+
+# File generate
+backend/src/generated/
+
+# Unggahan runtime
+backend/uploads/
+
+# Log
+*.log
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Internal workflow, prompts, and session notes
+.workflow/
+prompts/
+SESSION-SUMMARY.md
+WORKFLOW.md
+
+# Test screenshots and local artifacts
+.e2e-shots/
+*.zip
+youtube.link
+uploads/

@@ -1,0 +1,122 @@
+[
+  {
+    "email": "seller2@example.com",
+    "name": "Andi Pratama",
+    "storeAddress": "Jl. Kemang Raya No. 22",
+    "storeDescription": "Gadget, audio wearable, dan perlengkapan kamera pilihan untuk aktivitas digital Anda.",
+    "storeCity": "Jakarta Selatan",
+    "storeProvince": "DKI Jakarta"
+  },
+  {
+    "email": "seller3@example.com",
+    "name": "Dewi Lestari",
+    "storeAddress": "Jl. Braga No. 45",
+    "storeDescription": "Speaker, mikrofon, dan tripod berkualitas untuk kebutuhan hiburan dan konten.",
+    "storeCity": "Bandung",
+    "storeProvince": "Jawa Barat"
+  },
+  {
+    "email": "seller4@example.com",
+    "name": "Rizky Hidayat",
+    "storeAddress": "Jl. Rungkut Industri No. 8",
+    "storeDescription": "Perangkat komputer, keyboard, mouse, dan monitor untuk kerja dan belajar.",
+    "storeCity": "Surabaya",
+    "storeProvince": "Jawa Timur"
+  },
+  {
+    "email": "seller5@example.com",
+    "name": "Siti Aminah",
+    "storeAddress": "Jl. Pandanaran No. 17",
+    "storeDescription": "Elektronik rumah tangga praktis yang membuat ruangan lebih sejuk dan bersih.",
+    "storeCity": "Semarang",
+    "storeProvince": "Jawa Tengah"
+  },
+  {
+    "email": "seller6@example.com",
+    "name": "Agus Setiawan",
+    "storeAddress": "Jl. Cihampelas No. 101",
+    "storeDescription": "Pakaian pria kasual dengan potongan nyaman untuk aktivitas sehari-hari.",
+    "storeCity": "Bandung",
+    "storeProvince": "Jawa Barat"
+  },
+  {
+    "email": "seller7@example.com",
+    "name": "Rina Kartika",
+    "storeAddress": "Jl. Kemang Selatan No. 9",
+    "storeDescription": "Busana wanita modern dengan bahan nyaman dan desain anggun.",
+    "storeCity": "Jakarta Selatan",
+    "storeProvince": "DKI Jakarta"
+  },
+  {
+    "email": "seller8@example.com",
+    "name": "Bambang Wijaya",
+    "storeAddress": "Jl. Malioboro No. 52",
+    "storeDescription": "Sepatu dan tas pilihan yang nyaman dipakai untuk kerja maupun jalan santai.",
+    "storeCity": "Yogyakarta",
+    "storeProvince": "DI Yogyakarta"
+  },
+  {
+    "email": "seller9@example.com",
+    "name": "Maya Sari",
+    "storeAddress": "Jl. Darmo Permai No. 18",
+    "storeDescription": "Aksesori harian seperti tas, topi, dan kaus kaki untuk melengkapi gaya Anda.",
+    "storeCity": "Surabaya",
+    "storeProvince": "Jawa Timur"
+  },
+  {
+    "email": "seller10@example.com",
+    "name": "Hendra Gunawan",
+    "storeAddress": "Jl. Mataram No. 33",
+    "storeDescription": "Perlengkapan dapur lengkap dari wadah makanan hingga panci dan penggorengan.",
+    "storeCity": "Semarang",
+    "storeProvince": "Jawa Tengah"
+  },
+  {
+    "email": "seller11@example.com",
+    "name": "Yuni Astuti",
+    "storeAddress": "Jl. Ahmad Yani No. 61",
+    "storeDescription": "Perabot rumah serbaguna untuk merapikan ruangan dengan tampilan minimalis.",
+    "storeCity": "Surabaya",
+    "storeProvince": "Jawa Timur"
+  },
+  {
+    "email": "seller12@example.com",
+    "name": "Dedi Kurniawan",
+    "storeAddress": "Jl. Kaliurang No. 27",
+    "storeDescription": "Dekorasi rumah asri dengan lampu hias, pot tanaman, dan vas bunga.",
+    "storeCity": "Yogyakarta",
+    "storeProvince": "DI Yogyakarta"
+  },
+  {
+    "email": "seller13@example.com",
+    "name": "Lilis Handayani",
+    "storeAddress": "Jl. Tebet Barat No. 14",
+    "storeDescription": "Perlengkapan kebersihan dan kerapian rumah untuk hidup lebih nyaman.",
+    "storeCity": "Jakarta Selatan",
+    "storeProvince": "DKI Jakarta"
+  },
+  {
+    "email": "seller14@example.com",
+    "name": "Fajar Nugroho",
+    "storeAddress": "Jl. Soekarno Hatta No. 40",
+    "storeDescription": "Peralatan minum dan santap berkualitas untuk rumah maupun bekal kerja.",
+    "storeCity": "Malang",
+    "storeProvince": "Jawa Timur"
+  },
+  {
+    "email": "seller15@example.com",
+    "name": "Putri Maharani",
+    "storeAddress": "Jl. Sunset Road No. 88",
+    "storeDescription": "Fashion kasual dan muslimah dengan warna-warna hangat khas Bali.",
+    "storeCity": "Denpasar",
+    "storeProvince": "Bali"
+  },
+  {
+    "email": "seller16@example.com",
+    "name": "Bayu Saputra",
+    "storeAddress": "Jl. Pettarani No. 12",
+    "storeDescription": "Power bank, charger, dan kabel berkualitas agar perangkat selalu siap.",
+    "storeCity": "Makassar",
+    "storeProvince": "Sulawesi Selatan"
+  }
+]
