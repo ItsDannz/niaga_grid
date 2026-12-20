@@ -20,9 +20,9 @@ export class EnvironmentVariables {
   @MinLength(1)
   DATABASE_URL!: string;
 
+  @IsOptional()
   @IsString()
-  @MinLength(1)
-  TEST_DATABASE_URL!: string;
+  TEST_DATABASE_URL?: string;
 
   @IsString()
   @MinLength(32)
