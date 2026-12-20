@@ -1,8 +1,5 @@
 const { copyFileSync, existsSync, mkdirSync, readdirSync } = require('node:fs');
 const { join, resolve } = require('node:path');
-const { NestFactory } = require('@nestjs/core');
-const { AppModule } = require('../dist/app.module.js');
-const { setupApp } = require('../dist/app.setup.js');
 
 let appPromise;
 
@@ -26,6 +23,9 @@ async function getApp() {
   if (!appPromise) {
     appPromise = (async () => {
       prepareUploads();
+      const { NestFactory } = await import('@nestjs/core');
+      const { AppModule } = await import('../dist/app.module.js');
+      const { setupApp } = await import('../dist/app.setup.js');
       const app = await NestFactory.create(AppModule, { logger: ['error', 'warn'] });
       setupApp(app);
       await app.init();
@@ -41,8 +41,12 @@ module.exports = async function handler(req, res) {
     const instance = app.getHttpAdapter().getInstance();
     return instance(req, res);
   } catch (error) {
+    appPromise = null;
     console.error(error);
-    if (!res.headersSent) res.statusCode = 500;
-    res.end('Internal Server Error');
+    if (!res.headersSent) {
+      res.statusCode = 500;
+      res.setHeader('content-type', 'application/json');
+    }
+    res.end(JSON.stringify({ error: String(error?.message ?? error), node: process.version }));
   }
 };
