@@ -36,12 +36,6 @@ async function getApp() {
 }
 
 export default async function handler(req, res) {
-  if (req.headers['x-diag'] === '1') {
-    res.statusCode = 200;
-    res.setHeader('content-type', 'application/json');
-    res.end(JSON.stringify({ url: req.url, method: req.method, headers: { forwarded: req.headers['x-forwarded-uri'], original: req.headers['x-vercel-original-path'], rewrite: req.headers['x-rewrite-url'], host: req.headers.host } }));
-    return;
-  }
   try {
     if (req.url && req.url.includes('...path=')) {
       const [pathname, query = ''] = req.url.split('?');
