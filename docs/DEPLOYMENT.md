@@ -12,6 +12,10 @@ Browser hanya mengakses domain Vercel. Request `/api/*` diteruskan oleh rewrite 
 
 ## 1. Database — Neon
 
+Project Neon `winter-night-79582150` (organisasi `org-cold-mode-63707657`) sudah terhubung ke repo ini lewat `neon init`. Kredensial branch `production` tersimpan di `.env.local` (tidak di-commit) dengan key `DATABASE_URL` dan `DATABASE_URL_UNPOOLED`. Migrasi (11 migrasi) dan seed sudah dijalankan ke database tersebut.
+
+Jika perlu membuat project Neon baru dari nol:
+
 1. Buat project di [neon.tech](https://neon.tech), lalu salin connection string PostgreSQL (gunakan koneksi **direct**, bukan pooled, agar migrasi Prisma aman).
 2. Dari folder `backend` di komputer lokal, jalankan migrasi dan seed ke database Neon:
 
