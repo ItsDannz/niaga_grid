@@ -4,7 +4,7 @@
   "installCommand": "pnpm install --frozen-lockfile",
   "buildCommand": "pnpm prisma generate && pnpm build",
   "functions": {
-    "api/[...path].js": {
+    "api/**": {
       "includeFiles": "{dist/**,prisma/seed-assets/**}",
       "maxDuration": 30,
       "memory": 1024
