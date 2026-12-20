@@ -47,6 +47,6 @@ export default async function handler(req, res) {
       res.statusCode = 500;
       res.setHeader('content-type', 'application/json');
     }
-    res.end(JSON.stringify({ error: String(error?.message ?? error), node: process.version }));
+    res.end(JSON.stringify({ statusCode: 500, message: 'Internal Server Error' }));
   }
 }
