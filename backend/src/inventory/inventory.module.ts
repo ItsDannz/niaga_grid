@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
-import { MailModule } from '../mail/mail.module';
-import { InventoryController } from './inventory.controller';
-import { InventoryService } from './inventory.service';
+import { MailModule } from '../mail/mail.module.js';
+import { InventoryController } from './inventory.controller.js';
+import { InventoryService } from './inventory.service.js';
 
 @Module({
   imports: [MailModule],

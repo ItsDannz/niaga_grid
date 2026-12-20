@@ -8,7 +8,7 @@ import {
 } from '@nestjs/common';
 import { STATUS_CODES } from 'http';
 import { Request, Response } from 'express';
-import { Prisma } from '../../generated/prisma/client';
+import { Prisma } from '../../generated/prisma/client.js';
 
 @Catch()
 export class AllExceptionsFilter implements ExceptionFilter {

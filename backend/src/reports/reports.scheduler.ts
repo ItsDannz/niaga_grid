@@ -1,5 +1,5 @@
 import { Injectable, Logger, OnModuleDestroy, OnModuleInit } from '@nestjs/common';
-import { ReportsService } from './reports.service';
+import { ReportsService } from './reports.service.js';
 
 const TICK_INTERVAL_MS = 10 * 60 * 1000;
 

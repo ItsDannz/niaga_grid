@@ -1,8 +1,8 @@
 import { Module } from '@nestjs/common';
 import { MulterModule } from '@nestjs/platform-express';
-import { createImageMulterOptions } from './upload-options';
-import { UploadsController } from './uploads.controller';
-import { UploadsService } from './uploads.service';
+import { createImageMulterOptions } from './upload-options.js';
+import { UploadsController } from './uploads.controller.js';
+import { UploadsService } from './uploads.service.js';
 
 @Module({
   imports: [MulterModule.registerAsync({ useFactory: createImageMulterOptions })],

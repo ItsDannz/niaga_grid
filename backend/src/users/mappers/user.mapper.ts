@@ -1,5 +1,5 @@
-import { User } from '../../generated/prisma/client';
-import { UserPublicDto } from '../dto/user-public.dto';
+import { User } from '../../generated/prisma/client.js';
+import { UserPublicDto } from '../dto/user-public.dto.js';
 
 export function toUserPublic(user: Pick<User, 'id' | 'email' | 'name' | 'role' | 'createdAt'>): UserPublicDto {
   return {

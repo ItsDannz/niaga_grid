@@ -1,5 +1,5 @@
-import { OrderStatus } from '../generated/prisma/client';
-import { ALLOWED_TRANSITIONS, isAllowedTransition } from './order-status';
+import { OrderStatus } from '../generated/prisma/client.js';
+import { ALLOWED_TRANSITIONS, isAllowedTransition } from './order-status.js';
 
 describe('order-status', () => {
   it('mengizinkan tepat transisi yang ada di matriks', () => {

@@ -1,6 +1,6 @@
 import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { ProductSummary, productSummaryInclude, toProductSummary } from '../products/mappers/product.mapper';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { ProductSummary, productSummaryInclude, toProductSummary } from '../products/mappers/product.mapper.js';
 
 export interface WishlistResponse {
   data: ProductSummary[];

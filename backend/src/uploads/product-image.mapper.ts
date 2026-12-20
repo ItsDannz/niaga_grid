@@ -1,4 +1,4 @@
-import { ProductImage } from '../generated/prisma/client';
+import { ProductImage } from '../generated/prisma/client.js';
 
 export interface ProductImageDto {
   id: string;

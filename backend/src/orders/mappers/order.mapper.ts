@@ -1,4 +1,4 @@
-import { OrderStatus, PaymentMethod, PaymentStatus, Prisma, VoucherScope } from '../../generated/prisma/client';
+import { OrderStatus, PaymentMethod, PaymentStatus, Prisma, VoucherScope } from '../../generated/prisma/client.js';
 
 export const orderInclude = {
   items: { orderBy: { id: 'asc' } },

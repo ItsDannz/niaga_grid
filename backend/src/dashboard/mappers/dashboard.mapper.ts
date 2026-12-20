@@ -1,5 +1,5 @@
-import { OrderStatus, Prisma } from '../../generated/prisma/client';
-import { TrendRange } from '../period';
+import { OrderStatus, Prisma } from '../../generated/prisma/client.js';
+import { TrendRange } from '../period.js';
 
 export interface PeriodMetric {
   today: number;

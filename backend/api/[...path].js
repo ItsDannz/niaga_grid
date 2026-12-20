@@ -1,5 +1,5 @@
-const { copyFileSync, existsSync, mkdirSync, readdirSync } = require('node:fs');
-const { join, resolve } = require('node:path');
+import { copyFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 
 let appPromise;
 
@@ -35,7 +35,7 @@ async function getApp() {
   return appPromise;
 }
 
-module.exports = async function handler(req, res) {
+export default async function handler(req, res) {
   try {
     const app = await getApp();
     const instance = app.getHttpAdapter().getInstance();
@@ -49,4 +49,4 @@ module.exports = async function handler(req, res) {
     }
     res.end(JSON.stringify({ error: String(error?.message ?? error), node: process.version }));
   }
-};
+}

@@ -1,9 +1,9 @@
 import { CanActivate, ExecutionContext, Injectable, UnauthorizedException } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
 import { Request } from 'express';
-import { Role } from '../../generated/prisma/client';
-import { JwtAuthPayload } from '../../auth/strategies/jwt.strategy';
-import { ROLES_KEY } from '../decorators/roles.decorator';
+import { Role } from '../../generated/prisma/client.js';
+import { JwtAuthPayload } from '../../auth/strategies/jwt.strategy.js';
+import { ROLES_KEY } from '../decorators/roles.decorator.js';
 
 @Injectable()
 export class RolesGuard implements CanActivate {

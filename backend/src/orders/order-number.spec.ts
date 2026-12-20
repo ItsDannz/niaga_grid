@@ -1,4 +1,4 @@
-import { generateOrderNumber } from './order-number';
+import { generateOrderNumber } from './order-number.js';
 
 describe('generateOrderNumber', () => {
   it('memakai tanggal UTC dan suffix 6 karakter 0-9A-Z', () => {

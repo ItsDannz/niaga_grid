@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { CategoryDto, toCategoryDto } from './category.mapper';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { CategoryDto, toCategoryDto } from './category.mapper.js';
 
 @Injectable()
 export class CategoriesService {

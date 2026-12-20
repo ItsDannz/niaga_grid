@@ -1,7 +1,7 @@
 import { ExecutionContext, HttpException } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { Request, Response } from 'express';
-import { LoginRateLimitGuard } from './login-rate-limit.guard';
+import { LoginRateLimitGuard } from './login-rate-limit.guard.js';
 
 describe('LoginRateLimitGuard', () => {
   const config = { get: jest.fn() };

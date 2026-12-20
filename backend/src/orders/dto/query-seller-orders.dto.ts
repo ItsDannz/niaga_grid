@@ -1,6 +1,6 @@
 import { Type } from 'class-transformer';
 import { IsEnum, IsInt, IsOptional, Max, Min } from 'class-validator';
-import { OrderStatus } from '../../generated/prisma/client';
+import { OrderStatus } from '../../generated/prisma/client.js';
 
 export class QuerySellerOrdersDto {
   @IsOptional()

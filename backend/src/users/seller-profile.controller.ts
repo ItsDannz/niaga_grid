@@ -1,11 +1,11 @@
 import { Body, Controller, Get, Patch, Post, UploadedFile, UseInterceptors } from '@nestjs/common';
 import { FileInterceptor } from '@nestjs/platform-express';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { Role } from '../generated/prisma/client';
-import { UpdateSellerProfileDto } from './dto/seller-profile.dto';
-import { UsersService } from './users.service';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { Role } from '../generated/prisma/client.js';
+import { UpdateSellerProfileDto } from './dto/seller-profile.dto.js';
+import { UsersService } from './users.service.js';
 
 export interface SellerProfile {
   id: string;

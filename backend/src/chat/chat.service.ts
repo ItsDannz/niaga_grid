@@ -4,8 +4,8 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { CreateConversationDto, SendMessageDto } from './dto/chat.dto';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { CreateConversationDto, SendMessageDto } from './dto/chat.dto.js';
 
 export interface ChatParty {
   id: string;

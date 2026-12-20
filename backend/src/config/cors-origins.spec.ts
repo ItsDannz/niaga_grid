@@ -1,4 +1,4 @@
-import { resolveTrustedOrigins } from './cors-origins';
+import { resolveTrustedOrigins } from './cors-origins.js';
 
 describe('resolveTrustedOrigins', () => {
   const originalEnv = process.env.CORS_ORIGIN;

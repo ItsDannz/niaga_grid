@@ -10,7 +10,7 @@ import {
   startOfToday,
   startOfWeek,
   trendWindowStart,
-} from './period';
+} from './period.js';
 
 describe('period', () => {
 

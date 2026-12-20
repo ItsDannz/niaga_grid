@@ -1,9 +1,9 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { User } from '../generated/prisma/client';
-import { UploadsService } from '../uploads/uploads.service';
-import { UpdateSellerProfileDto } from './dto/seller-profile.dto';
-import { SellerProfile } from './seller-profile.controller';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { User } from '../generated/prisma/client.js';
+import { UploadsService } from '../uploads/uploads.service.js';
+import { UpdateSellerProfileDto } from './dto/seller-profile.dto.js';
+import { SellerProfile } from './seller-profile.controller.js';
 
 const SELLER_PROFILE_SELECT = {
   id: true,

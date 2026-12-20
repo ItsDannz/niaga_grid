@@ -1,15 +1,15 @@
 import { Body, Controller, Get, Param, Post } from '@nestjs/common';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { Role } from '../generated/prisma/client';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { Role } from '../generated/prisma/client.js';
 import {
   ChatMessageView,
   ChatService,
   ConversationDetail,
   ConversationSummary,
-} from './chat.service';
-import { CreateConversationDto, SendMessageDto } from './dto/chat.dto';
+} from './chat.service.js';
+import { CreateConversationDto, SendMessageDto } from './dto/chat.dto.js';
 
 @Controller('chat')
 export class ChatController {

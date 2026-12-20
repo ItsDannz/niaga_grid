@@ -1,11 +1,11 @@
 import { Module } from '@nestjs/common';
-import { ShippingModule } from '../shipping/shipping.module';
-import { InventoryModule } from '../inventory/inventory.module';
-import { MailModule } from '../mail/mail.module';
-import { OrderExpiryScheduler } from './order-expiry.scheduler';
-import { OrdersController } from './orders.controller';
-import { OrdersService } from './orders.service';
-import { SellerOrdersController } from './seller-orders.controller';
+import { ShippingModule } from '../shipping/shipping.module.js';
+import { InventoryModule } from '../inventory/inventory.module.js';
+import { MailModule } from '../mail/mail.module.js';
+import { OrderExpiryScheduler } from './order-expiry.scheduler.js';
+import { OrdersController } from './orders.controller.js';
+import { OrdersService } from './orders.service.js';
+import { SellerOrdersController } from './seller-orders.controller.js';
 
 @Module({
   imports: [MailModule, InventoryModule, ShippingModule],

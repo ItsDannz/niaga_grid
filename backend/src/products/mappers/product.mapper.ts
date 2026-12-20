@@ -1,6 +1,6 @@
-import { Prisma } from '../../generated/prisma/client';
-import { CategoryDto, toCategoryDto } from '../../categories/category.mapper';
-import { ProductImageDto, toProductImageDto } from '../../uploads/product-image.mapper';
+import { Prisma } from '../../generated/prisma/client.js';
+import { CategoryDto, toCategoryDto } from '../../categories/category.mapper.js';
+import { ProductImageDto, toProductImageDto } from '../../uploads/product-image.mapper.js';
 
 export const productSummaryInclude = {
   category: true,

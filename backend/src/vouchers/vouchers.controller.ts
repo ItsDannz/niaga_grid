@@ -1,10 +1,10 @@
 import { Body, Controller, Get, Post } from '@nestjs/common';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { Role } from '../generated/prisma/client';
-import { RedeemVoucherDto } from './dto/redeem-voucher.dto';
-import { VouchersResponse, VouchersService } from './vouchers.service';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { Role } from '../generated/prisma/client.js';
+import { RedeemVoucherDto } from './dto/redeem-voucher.dto.js';
+import { VouchersResponse, VouchersService } from './vouchers.service.js';
 
 @Controller('vouchers')
 @Roles(Role.CUSTOMER)

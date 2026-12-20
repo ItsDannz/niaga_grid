@@ -1,12 +1,12 @@
 import { Body, Controller, Get, Param, Patch, Query } from '@nestjs/common';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { Role } from '../generated/prisma/client';
-import { QueryInventoryDto } from './dto/query-inventory.dto';
-import { UpdateStockDto } from './dto/update-stock.dto';
-import { InventoryService } from './inventory.service';
-import { InventoryProduct } from './mappers/inventory.mapper';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { Role } from '../generated/prisma/client.js';
+import { QueryInventoryDto } from './dto/query-inventory.dto.js';
+import { UpdateStockDto } from './dto/update-stock.dto.js';
+import { InventoryService } from './inventory.service.js';
+import { InventoryProduct } from './mappers/inventory.mapper.js';
 
 interface PaginatedInventory {
   data: InventoryProduct[];

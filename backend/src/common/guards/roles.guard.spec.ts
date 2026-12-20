@@ -1,7 +1,7 @@
 import { ExecutionContext, UnauthorizedException } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import { Role } from '../../generated/prisma/client';
-import { RolesGuard } from './roles.guard';
+import { Role } from '../../generated/prisma/client.js';
+import { RolesGuard } from './roles.guard.js';
 
 describe('RolesGuard', () => {
   const reflector = { getAllAndOverride: jest.fn() };

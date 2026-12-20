@@ -7,10 +7,10 @@ import {
 } from '@nestjs/common';
 import { readFile, rename, stat, unlink } from 'node:fs/promises';
 import { join, parse } from 'node:path';
-import { PrismaService } from '../prisma/prisma.service';
-import { extensionFor, sniffImageType } from './magic-bytes';
-import { ProductImageDto, toProductImageDto } from './product-image.mapper';
-import { maxImagesPerProduct, maxUploadBytes, uploadDir } from './upload-options';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { extensionFor, sniffImageType } from './magic-bytes.js';
+import { ProductImageDto, toProductImageDto } from './product-image.mapper.js';
+import { maxImagesPerProduct, maxUploadBytes, uploadDir } from './upload-options.js';
 
 const SAFE_FILENAME = /^[a-f0-9]+\.(jpeg|jpg|png|webp)$/;
 

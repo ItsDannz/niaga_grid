@@ -1,5 +1,5 @@
 import { Injectable, Logger, OnModuleDestroy, OnModuleInit } from '@nestjs/common';
-import { OrdersService } from './orders.service';
+import { OrdersService } from './orders.service.js';
 
 const TICK_INTERVAL_MS = 5 * 60 * 1000;
 const DEFAULT_EXPIRY_HOURS = 24;

@@ -1,6 +1,6 @@
 import { Controller, Get, Param } from '@nestjs/common';
-import { Public } from '../common/decorators/public.decorator';
-import { PublicSellerProfile, SellersService } from './sellers.service';
+import { Public } from '../common/decorators/public.decorator.js';
+import { PublicSellerProfile, SellersService } from './sellers.service.js';
 
 @Controller('sellers')
 export class SellersController {

@@ -4,8 +4,8 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { CreateReviewDto } from './dto/create-review.dto';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { CreateReviewDto } from './dto/create-review.dto.js';
 
 export interface ReviewResponse {
   id: string;

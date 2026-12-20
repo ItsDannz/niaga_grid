@@ -1,7 +1,7 @@
 import { ApiProperty } from '@nestjs/swagger';
 import { Transform } from 'class-transformer';
 import { IsEmail, IsEnum, IsNotEmpty, IsString, Matches, MaxLength, MinLength } from 'class-validator';
-import { Role } from '../../generated/prisma/client';
+import { Role } from '../../generated/prisma/client.js';
 
 export class RegisterDto {
   @ApiProperty({ example: 'Budi Santoso' })

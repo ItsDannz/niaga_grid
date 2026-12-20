@@ -1,7 +1,7 @@
 import { Controller, Delete, Get, Param, Post } from '@nestjs/common';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { WishlistResponse, WishlistService } from './wishlist.service';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { WishlistResponse, WishlistService } from './wishlist.service.js';
 
 @Controller('wishlist')
 export class WishlistController {

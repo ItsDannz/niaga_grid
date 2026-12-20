@@ -1,4 +1,4 @@
-import { Category } from '../generated/prisma/client';
+import { Category } from '../generated/prisma/client.js';
 
 export interface CategoryDto {
   id: string;

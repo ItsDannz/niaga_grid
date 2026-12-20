@@ -4,7 +4,7 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
+import { PrismaService } from '../prisma/prisma.service.js';
 
 export type UserVoucherStatus = 'AVAILABLE' | 'USED' | 'EXPIRED';
 export type VoucherScopeValue = 'SHIPPING' | 'PRODUCT';

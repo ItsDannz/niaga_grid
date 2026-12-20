@@ -1,4 +1,4 @@
-import { REFRESH_COOKIE_CLEAR_OPTIONS, REFRESH_COOKIE_NAME, REFRESH_COOKIE_OPTIONS } from './cookies';
+import { REFRESH_COOKIE_CLEAR_OPTIONS, REFRESH_COOKIE_NAME, REFRESH_COOKIE_OPTIONS } from './cookies.js';
 
 describe('konstanta cookie refresh_token', () => {
   it('menetapkan atribut keamanan sesuai kontrak', () => {

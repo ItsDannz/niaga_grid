@@ -1,16 +1,16 @@
 import { Body, Controller, Get, Param, Post } from '@nestjs/common';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Public } from '../common/decorators/public.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { Role } from '../generated/prisma/client';
-import { CreateReviewDto } from './dto/create-review.dto';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Public } from '../common/decorators/public.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { Role } from '../generated/prisma/client.js';
+import { CreateReviewDto } from './dto/create-review.dto.js';
 import {
   ReviewEligibilityResponse,
   ReviewListResponse,
   ReviewResponse,
   ReviewsService,
-} from './reviews.service';
+} from './reviews.service.js';
 
 @Controller('products')
 export class ReviewsController {

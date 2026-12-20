@@ -1,6 +1,6 @@
 import { ConfigService } from '@nestjs/config';
-import { MailService } from './mail.service';
-import { MailOrder, orderCancellationTemplate, orderConfirmationTemplate } from './mail.templates';
+import { MailService } from './mail.service.js';
+import { MailOrder, orderCancellationTemplate, orderConfirmationTemplate } from './mail.templates.js';
 
 const order: MailOrder = {
   orderNumber: 'ORD-20261209-ABC123',

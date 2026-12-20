@@ -1,9 +1,9 @@
 import { Injectable, Logger, NotFoundException } from '@nestjs/common';
-import { Prisma } from '../generated/prisma/client';
-import { LOW_STOCK_THRESHOLD } from '../inventory/mappers/inventory.mapper';
-import { MailWeeklySummary } from '../mail/mail.templates';
-import { MailService } from '../mail/mail.service';
-import { PrismaService } from '../prisma/prisma.service';
+import { Prisma } from '../generated/prisma/client.js';
+import { LOW_STOCK_THRESHOLD } from '../inventory/mappers/inventory.mapper.js';
+import { MailWeeklySummary } from '../mail/mail.templates.js';
+import { MailService } from '../mail/mail.service.js';
+import { PrismaService } from '../prisma/prisma.service.js';
 
 const ACTIVE_ORDER_FILTER = { status: { not: 'CANCELLED' } } as const;
 const TOP_PRODUCT_LIMIT = 5;

@@ -1,4 +1,4 @@
-import { OrderStatus } from '../generated/prisma/client';
+import { OrderStatus } from '../generated/prisma/client.js';
 
 export const ALLOWED_TRANSITIONS: Record<OrderStatus, OrderStatus[]> = {
   PENDING: [OrderStatus.PROCESSING, OrderStatus.CANCELLED],

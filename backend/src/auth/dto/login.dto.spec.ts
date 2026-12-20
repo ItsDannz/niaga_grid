@@ -1,6 +1,6 @@
 import { plainToInstance } from 'class-transformer';
 import { validateSync } from 'class-validator';
-import { LoginDto } from './login.dto';
+import { LoginDto } from './login.dto.js';
 
 function validate(payload: Record<string, unknown>) {
   const dto = plainToInstance(LoginDto, payload);

@@ -8,14 +8,14 @@ import { ConfigService } from '@nestjs/config';
 import { JwtService, JwtSignOptions } from '@nestjs/jwt';
 import argon2 from 'argon2';
 import { createHash, randomBytes, randomUUID } from 'node:crypto';
-import { PrismaService } from '../prisma/prisma.service';
-import { User } from '../generated/prisma/client';
-import { UserPublicDto } from '../users/dto/user-public.dto';
-import { toUserPublic } from '../users/mappers/user.mapper';
-import { UsersService } from '../users/users.service';
-import { LoginDto } from './dto/login.dto';
-import { RegisterDto } from './dto/register.dto';
-import { ChangePasswordDto, UpdateAccountDto } from './dto/update-account.dto';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { User } from '../generated/prisma/client.js';
+import { UserPublicDto } from '../users/dto/user-public.dto.js';
+import { toUserPublic } from '../users/mappers/user.mapper.js';
+import { UsersService } from '../users/users.service.js';
+import { LoginDto } from './dto/login.dto.js';
+import { RegisterDto } from './dto/register.dto.js';
+import { ChangePasswordDto, UpdateAccountDto } from './dto/update-account.dto.js';
 
 const ARGON2_OPTIONS = {
   type: argon2.argon2id,

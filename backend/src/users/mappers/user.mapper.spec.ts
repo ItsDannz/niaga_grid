@@ -1,5 +1,5 @@
-import { Role } from '../../generated/prisma/client';
-import { toUserPublic } from './user.mapper';
+import { Role } from '../../generated/prisma/client.js';
+import { toUserPublic } from './user.mapper.js';
 
 describe('toUserPublic', () => {
   it('memetakan User menjadi UserPublic tanpa passwordHash', () => {

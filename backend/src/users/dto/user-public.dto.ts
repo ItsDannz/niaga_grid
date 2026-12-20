@@ -1,5 +1,5 @@
 import { ApiProperty } from '@nestjs/swagger';
-import { Role } from '../../generated/prisma/client';
+import { Role } from '../../generated/prisma/client.js';
 
 export class UserPublicDto {
   @ApiProperty({ example: '550e8400-e29b-41d4-a716-446655440000' })

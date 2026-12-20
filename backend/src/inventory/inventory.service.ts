@@ -1,15 +1,15 @@
 import { ForbiddenException, Injectable, Logger, NotFoundException } from '@nestjs/common';
-import { Prisma } from '../generated/prisma/client';
-import { MailService } from '../mail/mail.service';
-import { PrismaService } from '../prisma/prisma.service';
-import { QueryInventoryDto } from './dto/query-inventory.dto';
-import { UpdateStockDto } from './dto/update-stock.dto';
+import { Prisma } from '../generated/prisma/client.js';
+import { MailService } from '../mail/mail.service.js';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { QueryInventoryDto } from './dto/query-inventory.dto.js';
+import { UpdateStockDto } from './dto/update-stock.dto.js';
 import {
   InventoryProduct,
   LOW_STOCK_THRESHOLD,
   inventoryInclude,
   toInventoryProduct,
-} from './mappers/inventory.mapper';
+} from './mappers/inventory.mapper.js';
 
 interface PaginatedInventory {
   data: InventoryProduct[];

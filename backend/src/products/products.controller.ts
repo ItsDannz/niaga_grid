@@ -8,16 +8,16 @@ import {
   Post,
   Query,
 } from '@nestjs/common';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Public } from '../common/decorators/public.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { Role } from '../generated/prisma/client';
-import { CreateProductDto } from './dto/create-product.dto';
-import { QueryProductsDto, QuerySellerProductsDto } from './dto/query-products.dto';
-import { UpdateProductDto } from './dto/update-product.dto';
-import { ProductDetail, ProductSummary } from './mappers/product.mapper';
-import { ProductsService } from './products.service';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Public } from '../common/decorators/public.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { Role } from '../generated/prisma/client.js';
+import { CreateProductDto } from './dto/create-product.dto.js';
+import { QueryProductsDto, QuerySellerProductsDto } from './dto/query-products.dto.js';
+import { UpdateProductDto } from './dto/update-product.dto.js';
+import { ProductDetail, ProductSummary } from './mappers/product.mapper.js';
+import { ProductsService } from './products.service.js';
 
 interface PaginatedProducts {
   data: ProductSummary[];

@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
-import { OrderStatus } from '../generated/prisma/client';
-import { LOW_STOCK_THRESHOLD } from '../inventory/mappers/inventory.mapper';
-import { PrismaService } from '../prisma/prisma.service';
+import { OrderStatus } from '../generated/prisma/client.js';
+import { LOW_STOCK_THRESHOLD } from '../inventory/mappers/inventory.mapper.js';
+import { PrismaService } from '../prisma/prisma.service.js';
 import {
   DashboardSummary,
   TopProduct,
@@ -10,7 +10,7 @@ import {
   lowStockProductInclude,
   toLowStockProduct,
   toOrderStatusBreakdown,
-} from './mappers/dashboard.mapper';
+} from './mappers/dashboard.mapper.js';
 import {
   TrendRange,
   buildTrendBuckets,
@@ -19,7 +19,7 @@ import {
   startOfToday,
   startOfWeek,
   trendWindowStart,
-} from './period';
+} from './period.js';
 
 const TOP_PRODUCT_LIMIT = 5;
 const ACTIVE_ORDER_FILTER = { status: { not: OrderStatus.CANCELLED } } as const;

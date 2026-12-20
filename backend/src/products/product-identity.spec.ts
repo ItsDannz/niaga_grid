@@ -1,4 +1,4 @@
-import { buildSku, randomSuffix, slugify } from './product-identity';
+import { buildSku, randomSuffix, slugify } from './product-identity.js';
 
 describe('product identity helpers', () => {
   it('slugify menghasilkan kebab-case dan memangkas pemisah tepi', () => {

@@ -1,15 +1,15 @@
 import { Body, Controller, Get, Param, Patch, Query } from '@nestjs/common';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { Role } from '../generated/prisma/client';
-import { QuerySellerOrdersDto } from './dto/query-seller-orders.dto';
-import { UpdateOrderStatusDto } from './dto/update-order-status.dto';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { Role } from '../generated/prisma/client.js';
+import { QuerySellerOrdersDto } from './dto/query-seller-orders.dto.js';
+import { UpdateOrderStatusDto } from './dto/update-order-status.dto.js';
 import {
   SellerOrderDetail,
   SellerOrderSummary,
-} from './mappers/seller-order.mapper';
-import { OrdersService } from './orders.service';
+} from './mappers/seller-order.mapper.js';
+import { OrdersService } from './orders.service.js';
 
 interface PaginatedSellerOrders {
   data: SellerOrderSummary[];

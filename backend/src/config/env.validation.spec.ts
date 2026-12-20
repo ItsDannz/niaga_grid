@@ -1,4 +1,4 @@
-import { Environment, validateEnv } from './env.validation';
+import { Environment, validateEnv } from './env.validation.js';
 
 describe('validateEnv', () => {
   const valid = {

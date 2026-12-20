@@ -1,7 +1,7 @@
 import { Controller, Get } from '@nestjs/common';
-import { Public } from '../common/decorators/public.decorator';
-import { CategoriesService } from './categories.service';
-import { CategoryDto } from './category.mapper';
+import { Public } from '../common/decorators/public.decorator.js';
+import { CategoriesService } from './categories.service.js';
+import { CategoryDto } from './category.mapper.js';
 
 @Controller('categories')
 export class CategoriesController {

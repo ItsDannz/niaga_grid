@@ -1,6 +1,6 @@
 import { ForbiddenException } from '@nestjs/common';
 import { NextFunction, Request, Response } from 'express';
-import { CsrfMiddleware } from './csrf.middleware';
+import { CsrfMiddleware } from './csrf.middleware.js';
 
 describe('CsrfMiddleware', () => {
   const middleware = new CsrfMiddleware();

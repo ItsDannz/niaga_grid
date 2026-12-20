@@ -1,6 +1,6 @@
 import { ArgumentsHost, BadRequestException, NotFoundException } from '@nestjs/common';
-import { Prisma } from '../../generated/prisma/client';
-import { AllExceptionsFilter } from './all-exceptions.filter';
+import { Prisma } from '../../generated/prisma/client.js';
+import { AllExceptionsFilter } from './all-exceptions.filter.js';
 
 describe('AllExceptionsFilter', () => {
   let filter: AllExceptionsFilter;

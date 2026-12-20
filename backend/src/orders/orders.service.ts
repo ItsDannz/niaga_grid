@@ -6,15 +6,15 @@ import {
   Logger,
   NotFoundException,
 } from '@nestjs/common';
-import { Prisma } from '../generated/prisma/client';
-import { InventoryService } from '../inventory/inventory.service';
-import { MailOrder, MailOrderItem } from '../mail/mail.templates';
-import { MailService } from '../mail/mail.service';
-import { PrismaService } from '../prisma/prisma.service';
-import { CreateOrderDto } from './dto/create-order.dto';
-import { QueryOrdersDto } from './dto/query-orders.dto';
-import { QuerySellerOrdersDto } from './dto/query-seller-orders.dto';
-import { UpdateOrderStatusDto } from './dto/update-order-status.dto';
+import { Prisma } from '../generated/prisma/client.js';
+import { InventoryService } from '../inventory/inventory.service.js';
+import { MailOrder, MailOrderItem } from '../mail/mail.templates.js';
+import { MailService } from '../mail/mail.service.js';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { CreateOrderDto } from './dto/create-order.dto.js';
+import { QueryOrdersDto } from './dto/query-orders.dto.js';
+import { QuerySellerOrdersDto } from './dto/query-seller-orders.dto.js';
+import { UpdateOrderStatusDto } from './dto/update-order-status.dto.js';
 import {
   OrderDetail,
   OrderSummary,
@@ -22,17 +22,17 @@ import {
   orderInclude,
   toOrderDetail,
   toOrderSummary,
-} from './mappers/order.mapper';
+} from './mappers/order.mapper.js';
 import {
   SellerOrderDetail,
   SellerOrderSummary,
   toSellerOrderDetail,
   toSellerOrderSummary,
-} from './mappers/seller-order.mapper';
-import { VoucherScope } from '../generated/prisma/client';
-import { ShippingSellerInput, ShippingService } from '../shipping/shipping.service';
-import { generateOrderNumber } from './order-number';
-import { isAllowedTransition } from './order-status';
+} from './mappers/seller-order.mapper.js';
+import { VoucherScope } from '../generated/prisma/client.js';
+import { ShippingSellerInput, ShippingService } from '../shipping/shipping.service.js';
+import { generateOrderNumber } from './order-number.js';
+import { isAllowedTransition } from './order-status.js';
 
 const MAX_ORDER_NUMBER_ATTEMPTS = 5;
 const MAX_WRITE_CONFLICT_ATTEMPTS = 3;

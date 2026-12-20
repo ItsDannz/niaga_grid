@@ -1,18 +1,18 @@
 import { Body, Controller, Get, HttpCode, HttpStatus, Patch, Post, Req, Res, UseGuards } from '@nestjs/common';
 import { ApiBearerAuth, ApiCreatedResponse, ApiOkResponse, ApiTags } from '@nestjs/swagger';
 import { Request, Response } from 'express';
-import { REFRESH_COOKIE_CLEAR_OPTIONS, REFRESH_COOKIE_NAME, REFRESH_COOKIE_OPTIONS } from '../common/cookies';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Public } from '../common/decorators/public.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { LoginRateLimitGuard } from '../common/guards/login-rate-limit.guard';
-import { Role } from '../generated/prisma/client';
-import { UserPublicDto } from '../users/dto/user-public.dto';
-import { AuthService } from './auth.service';
-import { LoginDto } from './dto/login.dto';
-import { RegisterDto } from './dto/register.dto';
-import { ChangePasswordDto, UpdateAccountDto } from './dto/update-account.dto';
-import { JwtAuthPayload } from './strategies/jwt.strategy';
+import { REFRESH_COOKIE_CLEAR_OPTIONS, REFRESH_COOKIE_NAME, REFRESH_COOKIE_OPTIONS } from '../common/cookies.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Public } from '../common/decorators/public.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { LoginRateLimitGuard } from '../common/guards/login-rate-limit.guard.js';
+import { Role } from '../generated/prisma/client.js';
+import { UserPublicDto } from '../users/dto/user-public.dto.js';
+import { AuthService } from './auth.service.js';
+import { LoginDto } from './dto/login.dto.js';
+import { RegisterDto } from './dto/register.dto.js';
+import { ChangePasswordDto, UpdateAccountDto } from './dto/update-account.dto.js';
+import { JwtAuthPayload } from './strategies/jwt.strategy.js';
 
 @ApiTags('auth')
 @Controller('auth')

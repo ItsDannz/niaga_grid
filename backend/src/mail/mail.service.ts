@@ -12,7 +12,7 @@ import {
   orderStatusTemplate,
   sellerNewOrderTemplate,
   weeklySalesSummaryTemplate,
-} from './mail.templates';
+} from './mail.templates.js';
 
 @Injectable()
 export class MailService implements OnModuleDestroy {

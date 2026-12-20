@@ -4,10 +4,10 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { AddCartItemDto } from './dto/add-cart-item.dto';
-import { UpdateCartItemDto } from './dto/update-cart-item.dto';
-import { CartResponse, cartInclude, toCartResponse } from './mappers/cart.mapper';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { AddCartItemDto } from './dto/add-cart-item.dto.js';
+import { UpdateCartItemDto } from './dto/update-cart-item.dto.js';
+import { CartResponse, cartInclude, toCartResponse } from './mappers/cart.mapper.js';
 
 @Injectable()
 export class CartService {

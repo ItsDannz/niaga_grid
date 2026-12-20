@@ -1,4 +1,4 @@
-import { sniffImageType, extensionFor } from './magic-bytes';
+import { sniffImageType, extensionFor } from './magic-bytes.js';
 
 describe('sniffImageType', () => {
   it('mengenali JPEG dari signature FF D8 FF', () => {

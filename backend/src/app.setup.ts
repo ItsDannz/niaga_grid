@@ -2,8 +2,8 @@ import { INestApplication, ValidationPipe } from '@nestjs/common';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import cookieParser from 'cookie-parser';
 import helmet from 'helmet';
-import { AllExceptionsFilter } from './common/filters/all-exceptions.filter';
-import { resolveTrustedOrigins } from './config/cors-origins';
+import { AllExceptionsFilter } from './common/filters/all-exceptions.filter.js';
+import { resolveTrustedOrigins } from './config/cors-origins.js';
 
 export function setupApp(app: INestApplication): void {
   app.setGlobalPrefix('api');

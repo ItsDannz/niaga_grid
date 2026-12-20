@@ -10,7 +10,7 @@ import {
   MaxLength,
   Min,
 } from 'class-validator';
-import { PaymentMethod } from '../../generated/prisma/client';
+import { PaymentMethod } from '../../generated/prisma/client.js';
 
 const trim = ({ value }: { value: unknown }): unknown =>
   typeof value === 'string' ? value.trim() : value;

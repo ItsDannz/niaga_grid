@@ -1,6 +1,6 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { estimateShippingDays, ShippingEstimate } from '../orders/shipping-estimate';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { estimateShippingDays, ShippingEstimate } from '../orders/shipping-estimate.js';
 
 export interface ShippingSellerInput {
   sellerId: string;

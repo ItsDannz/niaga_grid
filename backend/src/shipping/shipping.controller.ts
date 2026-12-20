@@ -1,10 +1,10 @@
 import { Body, Controller, Post } from '@nestjs/common';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { Role } from '../generated/prisma/client';
-import { EstimateShippingDto } from './dto/estimate-shipping.dto';
-import { ShippingQuote, ShippingService } from './shipping.service';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { Role } from '../generated/prisma/client.js';
+import { EstimateShippingDto } from './dto/estimate-shipping.dto.js';
+import { ShippingQuote, ShippingService } from './shipping.service.js';
 
 @Controller('shipping')
 @Roles(Role.CUSTOMER)

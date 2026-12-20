@@ -5,12 +5,12 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { Prisma } from '../generated/prisma/client';
-import { PrismaService } from '../prisma/prisma.service';
-import { UploadsService } from '../uploads/uploads.service';
-import { CreateProductDto } from './dto/create-product.dto';
-import { QueryProductsDto, QuerySellerProductsDto, ProductSort } from './dto/query-products.dto';
-import { UpdateProductDto } from './dto/update-product.dto';
+import { Prisma } from '../generated/prisma/client.js';
+import { PrismaService } from '../prisma/prisma.service.js';
+import { UploadsService } from '../uploads/uploads.service.js';
+import { CreateProductDto } from './dto/create-product.dto.js';
+import { QueryProductsDto, QuerySellerProductsDto, ProductSort } from './dto/query-products.dto.js';
+import { UpdateProductDto } from './dto/update-product.dto.js';
 import {
   ProductDetail,
   ProductSummary,
@@ -18,8 +18,8 @@ import {
   productSummaryInclude,
   toProductDetail,
   toProductSummary,
-} from './mappers/product.mapper';
-import { buildSku, randomSuffix, slugify } from './product-identity';
+} from './mappers/product.mapper.js';
+import { buildSku, randomSuffix, slugify } from './product-identity.js';
 
 interface PaginatedProducts {
   data: ProductSummary[];

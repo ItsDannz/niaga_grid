@@ -10,13 +10,13 @@ import {
 } from '@nestjs/common';
 import { FileInterceptor } from '@nestjs/platform-express';
 import { Response } from 'express';
-import { CurrentUser } from '../common/decorators/current-user.decorator';
-import { Public } from '../common/decorators/public.decorator';
-import { Roles } from '../common/decorators/roles.decorator';
-import { JwtAuthPayload } from '../auth/strategies/jwt.strategy';
-import { Role } from '../generated/prisma/client';
-import { ProductImageDto } from './product-image.mapper';
-import { UploadsService } from './uploads.service';
+import { CurrentUser } from '../common/decorators/current-user.decorator.js';
+import { Public } from '../common/decorators/public.decorator.js';
+import { Roles } from '../common/decorators/roles.decorator.js';
+import { JwtAuthPayload } from '../auth/strategies/jwt.strategy.js';
+import { Role } from '../generated/prisma/client.js';
+import { ProductImageDto } from './product-image.mapper.js';
+import { UploadsService } from './uploads.service.js';
 
 @Controller()
 export class UploadsController {
