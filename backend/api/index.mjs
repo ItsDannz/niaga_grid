@@ -1,5 +1,6 @@
 import { copyFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 let appPromise;
 
@@ -8,7 +9,8 @@ function prepareUploads() {
   const directory = configured.startsWith('/') ? configured : resolve(process.cwd(), configured);
   mkdirSync(directory, { recursive: true });
 
-  const seedDir = join(process.cwd(), 'prisma', 'seed-assets');
+  const projectRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
+  const seedDir = join(projectRoot, 'prisma', 'seed-assets');
   if (!existsSync(seedDir)) return;
   for (const file of readdirSync(seedDir)) {
     if (file === 'CREDITS.json') continue;
