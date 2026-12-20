@@ -5,7 +5,7 @@
   "description": "E-Commerce Dashboard API \u2014 NestJS + Prisma + PostgreSQL",
   "license": "UNLICENSED",
   "engines": {
-    "node": ">=20.19"
+    "node": "22.x"
   },
   "scripts": {
     "build": "nest build",
