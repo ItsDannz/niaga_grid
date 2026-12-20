@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: niagagrid-backend
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: corepack enable && pnpm install --frozen-lockfile --prod=false && pnpm prisma generate && pnpm build
+    startCommand: pnpm prisma migrate deploy && pnpm start:prod
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_ACCESS_SECRET
+        sync: false
+      - key: JWT_ACCESS_EXPIRES_IN
+        value: 15m
+      - key: REFRESH_TOKEN_TTL_DAYS
+        value: "7"
+      - key: CORS_ORIGIN
+        sync: false
+      - key: LOGIN_RATE_LIMIT_MAX
+        value: "10"
+      - key: LOGIN_RATE_LIMIT_WINDOW_SECONDS
+        value: "900"
+      - key: UPLOAD_DIR
+        value: uploads
+      - key: MAX_UPLOAD_MB
+        value: "5"
+      - key: MAX_IMAGES_PER_PRODUCT
+        value: "5"
+      - key: MAIL_HOST
+        value: 127.0.0.1
+      - key: MAIL_PORT
+        value: "1025"
+      - key: MAIL_FROM
+        value: no-reply@niagagrid.local
+      - key: MAIL_FROM_NAME
+        value: NiagaGrid

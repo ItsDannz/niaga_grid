@@ -161,3 +161,7 @@ docs/       Spesifikasi proyek (arsitektur, PRD, SOP, desain)
 ## Catatan Video Demo
 
 `youtube.link` **diisi manual** setelah video demo diunggah (unlisted). Jangan mengisi placeholder palsu di repositori. Skrip demo per user story dan file kode yang dijelaskan tersedia di `docs/specs/prd.md` §5.
+
+## Deploy (Vercel + Render + Neon)
+
+Konfigurasi gratis untuk hosting publik tersedia di [`render.yaml`](render.yaml) dan panduan langkah demi langkah di [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md): frontend Next.js di Vercel, backend NestJS di Render, dan PostgreSQL di Neon.

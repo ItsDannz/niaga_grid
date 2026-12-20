@@ -2,6 +2,7 @@
   "name": "backend",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@12.26.0",
   "description": "E-Commerce Dashboard API — NestJS + Prisma + PostgreSQL",
   "license": "UNLICENSED",
   "engines": {
