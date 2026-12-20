@@ -164,4 +164,4 @@ docs/       Spesifikasi proyek (arsitektur, PRD, SOP, desain)
 
 ## Deploy (Vercel + Render + Neon)
 
-Konfigurasi gratis untuk hosting publik tersedia di [`render.yaml`](render.yaml) dan panduan langkah demi langkah di [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md): frontend Next.js di Vercel, backend NestJS di Render, dan PostgreSQL di Neon.
+Panduan langkah demi langkah ada di [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md): frontend Next.js dan backend NestJS (serverless, `backend/vercel.json`) di Vercel, serta PostgreSQL di Neon — tanpa perlu kartu kredit. Alternatif backend di Render tersedia lewat [`render.yaml`](render.yaml).

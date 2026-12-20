@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "buildCommand": "pnpm prisma generate && pnpm build",
+  "functions": {
+    "api/[...path].js": {
+      "includeFiles": "{dist/**,prisma/seed-assets/**}",
+      "maxDuration": 30,
+      "memory": 1024
+    }
+  }
+}
