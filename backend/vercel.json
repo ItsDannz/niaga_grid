@@ -5,7 +5,7 @@
   "buildCommand": "pnpm prisma generate && pnpm build",
   "functions": {
     "api/**": {
-      "includeFiles": "{dist/**,prisma/seed-assets/**}",
+      "includeFiles": "{dist/**,prisma/seed-assets/**,package.json}",
       "maxDuration": 30,
       "memory": 1024
     }
