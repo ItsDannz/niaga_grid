@@ -3,11 +3,12 @@ export default async function handler(_req, res) {
   try {
     const { NestFactory } = await import('@nestjs/core');
     const { AppModule } = await import('../dist/app.module.js');
-    const { setupApp } = await import('../dist/app.setup.js');
     out.step = 'imported';
     const app = await NestFactory.create(AppModule, { logger: ['error', 'warn'] });
     out.step = 'created';
+    const { setupApp } = await import('../dist/app.setup.js');
     setupApp(app);
+    out.step = 'setup';
     await app.init();
     out.step = 'inited';
     out.ok = true;
